@@ -1,0 +1,159 @@
+.nosotros-page {
+    width: 100%;
+    padding: 60px 4%;
+    background-color: #111827; 
+    font-family: 'Poppins', sans-serif;
+    color: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nosotros-hero {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 80px;
+    width: 100%;
+    
+    
+    max-width: 1200px; 
+}
+
+.nosotros-texto {
+    flex: 1;
+}
+
+.nosotros-texto .subtitulo {
+    color: #00c8ff; 
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.nosotros-texto h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.nosotros-texto p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #9ca3af; 
+    margin-bottom: 15px;
+}
+
+.nosotros-banner-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nosotros-img {
+    width: 100%;
+    max-width: 500px; 
+    height: auto;
+    border-radius: 12px;
+    border-bottom: 4px solid #00c8ff; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.valores-seccion {
+    width: 100%;
+    
+   
+    max-width: 1200px; 
+}
+
+.valores-titulo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.valores-titulo::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #00c8ff;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+.valores-grid {
+    display: grid;
+    
+    
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    
+    gap: 30px;
+    width: 100%;
+    justify-content: center;
+}
+
+.valor-card {
+    background: #1f2937; 
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    max-width: 360px; 
+    width: 100%;
+    margin: 0 auto; 
+}
+
+.valor-card:hover {
+    transform: translateY(-5px);
+    border-color: #00c8ff;
+}
+
+.valor-icono {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.valor-card h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.valor-card p {
+    font-size: 14px;
+    color: #9ca3af;
+    line-height: 1.5;
+}
+
+
+@media (max-width: 992px) {
+    .nosotros-hero {
+        flex-direction: column; 
+        text-align: center;
+    }
+    
+    .nosotros-texto h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nosotros-page {
+        padding: 40px 15px;
+    }
+    
+    .valores-titulo {
+        font-size: 22px;
+    }
+}

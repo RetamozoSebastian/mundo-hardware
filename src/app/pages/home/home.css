@@ -1,0 +1,80 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container{
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.banner{
+  width: 100%;
+  display: block;
+}
+
+.categorias{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background: #ffffff;
+}
+
+.card{
+  flex: 1;
+  max-width: 300px;
+  min-width: 200px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,.12);
+  transition: .3s;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+}
+
+.card img{
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+}
+
+.contenido{
+  text-align: center;
+  padding: 25px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contenido h3{
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.contenido p{
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.btn{
+  display: inline-block;
+  padding: 12px 20px;
+  border: 2px solid #00b7ff;
+  color: #00b7ff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: .3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn:hover{
+  background: #00b7ff;
+  color: #ffffff;
+}
+
